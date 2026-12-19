@@ -1,0 +1,22 @@
+# Folders Unreal regenerates on its own
+/Binaries/
+/Build/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+
+# Visual Studio files
+/.vs/
+*.sln
+*.VC.db
+*.opensdf
+*.sdf
+*.suo
+
+# Epic's Starter Content is about 634 MB and comes with the engine.
+# Keep only the two materials the game's floor tile needs.
+/Content/StarterContent/**
+!/Content/StarterContent/Blueprints/
+!/Content/StarterContent/Blueprints/Assets/
+!/Content/StarterContent/Blueprints/Assets/M_LightStage_Skybox_Black.uasset
+!/Content/StarterContent/Blueprints/Assets/M_LightStage_Skybox_Master.uasset
